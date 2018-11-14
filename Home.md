@@ -16,7 +16,7 @@ wget -N --no-check-certificate https://softs.wtf/Bash/ssr.sh && chmod +x ssr.sh 
 ———————————————————代码分割线————————————————
 
 
-**谷歌BBR加速脚本**
+**谷歌BBR加速脚本：**
 
 ———————————————————代码分割线————————————————
 
